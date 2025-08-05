@@ -1,0 +1,23 @@
+
+body {
+  background-color: #000;
+  color: yellow;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+header {
+  padding: 10px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 18px;
+}
